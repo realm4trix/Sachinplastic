@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Plastic & Packaging Wholesaler | Dalsingsarai</title>
+  <meta name="description" content="Wholesale supplier of polythene bags, PP woven bags, BOPP adhesive tapes, and packaging materials at Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar." />
+  <style>
+    :root {
+      --primary: #0f4c81;
+      --primary-dark: #093256;
+      --accent: #16a34a;
+      --accent-dark: #15803d;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand h1 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .brand span {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: block;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 0.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-whatsapp {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--accent-dark);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      padding: 3.5rem 1.25rem;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin-bottom: 1rem;
+      letter-spacing: 0.3px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+
+    .hero .btn {
+      padding: 0.8rem 1.5rem;
+      font-size: 1rem;
+    }
+
+    .btn-outline-light {
+      border: 1.5px solid #fff;
+      color: #fff;
+      background: transparent;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    /* Product Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .card-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: #e0f2fe;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      align-self: flex-start;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .card ul {
+      list-style: none;
+      font-size: 0.88rem;
+      margin-bottom: 1.25rem;
+      color: var(--text);
+    }
+
+    .card ul li {
+      padding: 0.2rem 0;
+    }
+
+    .card ul li::before {
+      content: "✓ ";
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Two Column Quote & Location */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.6rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .info-item {
+      margin-bottom: 1.1rem;
+    }
+
+    .info-item strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--primary);
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 220px;
+      border: 0;
+      border-radius: 8px;
+      margin-top: 0.75rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.75rem 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <h1>Sachin Plastic & Packaging Wholesaler</h1>
+        <span>SardarGunj, Dalsingsarai, Bihar</span>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:+918873*****" class="btn btn-primary">Call Shop</a>
+        <a href="https://wa.me/918873*****?text=Hello%20Sachin%20Plastic%20%26%20Packaging%20Wholesaler%2C%20I%20want%20to%20enquire%20about%20wholesale%20rates." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="badge">Wholesale & Bulk Supply • Dalsingsarai</div>
+      <h2>Reliable Plastic & Packaging Supplies at Wholesale Rates</h2>
+      <p>Direct bulk stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and commercial packaging materials for retailers, kirana stores, and businesses.</p>
+      <div class="hero-buttons">
+        <a href="#products" class="btn btn-whatsapp">View Product Catalogue</a>
+        <a href="#quote" class="btn btn-outline-light">Request Bulk Rate List</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products Section -->
+  <section id="products">
+    <h2 class="section-title">Wholesale Product Range</h2>
+    <p class="section-subtitle">Available in bulk bundles, rolls, and custom sizes for daily retail and commercial use.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="card-tag">Bulk Bundles</span>
+          <h3>Polythene Bags</h3>
+          <p>Durable carry bags and packaging pouches suited for grocery stores, garment shops, and general retail.</p>
+          <ul>
+            <li>LDPE & HM-HDPE Bags</li>
+            <li>Multiple Sizes & Thicknesses</li>
+            <li>Plain & Gusseted Options</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Polythene%20Bags." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">Heavy Duty</span>
+          <h3>Woven Bags (PP Sacks)</h3>
+          <p>High-strength polypropylene woven sacks built for grains, flour, pulses, fertilizers, and bulk goods.</p>
+          <ul>
+            <li>Laminated & Unlaminated Sacks</li>
+            <li>10 kg to 50 kg Capacity</li>
+            <li>Tear & Moisture Resistant</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Woven%20Bags." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">Carton Sealing</span>
+          <h3>Adhesive Tapes</h3>
+          <p>Strong-grip BOPP packaging tapes for box sealing, dispatch, and warehouse operations.</p>
+          <ul>
+            <li>Transparent & Brown BOPP Tapes</li>
+            <li>1-inch, 2-inch & 3-inch Widths</li>
+            <li>High-Tack Industrial Adhesive</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Adhesive%20Tapes." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-tag">Protective Wrap</span>
+          <h3>Packaging Rolls & Sheets</h3>
+          <p>Industrial wrapping films and sheets to protect goods during storage and long-distance transport.</p>
+          <ul>
+            <li>Stretch Film & Shrink Rolls</li>
+            <li>Plastic Packaging Sheets</li>
+            <li>Bulk Roll Supply</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Packaging%20Rolls." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bulk Quote & Store Location -->
+  <section id="quote">
+    <div class="two-col">
+      <!-- Instant WhatsApp Quote Form -->
+      <div class="box">
+        <h2 class="section-title">Get a Quick Bulk Quote</h2>
+        <p class="section-subtitle">Fill in your requirement below to send your order inquiry directly to our shop on WhatsApp.</p>
+
+        <form onsubmit="sendWhatsAppQuote(event)">
+          <div class="form-group">
+            <label for="buyerName">Your Name / Shop Name</label>
+            <input type="text" id="buyerName" required placeholder="e.g., Sharma General Store" />
+          </div>
+          <div class="form-group">
+            <label for="productSelect">Product Category</label>
+            <select id="productSelect">
+              <option value="Polythene Bags">Polythene Bags</option>
+              <option value="Woven Bags (PP Sacks)">Woven Bags (PP Sacks)</option>
+              <option value="Adhesive Tapes">Adhesive Tapes</option>
+              <option value="Packaging Rolls & Sheets">Packaging Rolls & Sheets</option>
+              <option value="Mixed Wholesale Order">Mixed Wholesale Order</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quantity">Estimated Quantity & Size Details</label>
+            <textarea id="quantity" rows="3" required placeholder="e.g., 50 kg polythene bags (12x16) and 2 boxes of 2-inch brown tape"></textarea>
+          </div>
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Send Inquiry via WhatsApp</button>
+        </form>
+      </div>
+
+      <!-- Shop Address & Map -->
+      <div class="box">
+        <h2 class="section-title">Visit Our Wholesale Store</h2>
+        <p class="section-subtitle">Walk in for sample checks and same-day bulk pickup.</p>
+
+        <div class="info-item">
+          <strong>Shop Address</strong>
+          <span>Sachin Plastic, Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</span>
+        </div>
+
+        <div class="info-item">
+          <strong>Business Hours</strong>
+          <span>Monday – Saturday: 9:00 AM – 8:00 PM</span>
+        </div>
+
+        <div class="info-item">
+          <strong>Direct Contact</strong>
+          <span>+91 98765 43210</span>
+        </div>
+
+        <iframe
+          class="map-frame"
+          title="Sachin Plastic & Packaging Wholesaler Location"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Sachin%20Plastic%20Bus%20Stand%20Rd%20SardarGunj%20Dalsingsarai%20Bihar%20848114&t=&z=15&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Sachin Plastic & Packaging Wholesaler</strong></p>
+    <p>Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</p>
+  </footer>
+
+  <script>
+    // Replace with your shop's 10-digit mobile number prefixed with 91
+    const SHOP_WHATSAPP_NUMBER = "918873*****";
+
+    function sendWhatsAppQuote(event) {
+      event.preventDefault();
+      const name = document.getElementById("buyerName").value.trim();
+      const product = document.getElementById("productSelect").value;
+      const details = document.getElementById("quantity").value.trim();
+
+      const message = `Hello Sachin Plastic & Packaging Wholesaler,\n\n*Name/Shop:* ${name}\n*Product:* ${product}\n*Requirement:* ${details}\n\nPlease share your best wholesale rates.`;
+      const url = `https://wa.me/${SHOP_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener");
+    }
+  </script>
+</body>
+</html>
