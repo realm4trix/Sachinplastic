@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sachin Plastic & Packaging Wholesaler | Dalsingsarai, Bihar</title>
-  <meta name="description" content="Wholesale supplier of polythene bags, PP woven sacks, BOPP adhesive tapes, and stretch rolls at Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114." />
+  <title>Sachin Plastic & Packaging Wholesaler | Dalsingsarai</title>
+  <meta name="description" content="Wholesale supplier of polythene bags, PP woven sacks, BOPP adhesive tapes, and packaging materials at Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114." />
 
   <!-- Local Google Business SEO Schema -->
   <script type="application/ld+json">
@@ -12,7 +12,6 @@
     "@context": "https://schema.org",
     "@type": "WholesaleStore",
     "name": "Sachin Plastic & Packaging Wholesaler",
-    "description": "Wholesale supplier of polythene bags, PP woven bags, BOPP adhesive tapes, and commercial packaging materials in Dalsingsarai.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Near Masjid, Bus Stand Rd, SardarGunj",
@@ -21,9 +20,8 @@
       "postalCode": "848114",
       "addressCountry": "IN"
     },
-    "telephone": "+918873159540",
-    "openingHours": "Mo-Sa 09:00-20:00",
-    "priceRange": "₹₹"
+    "telephone": "+919876543210",
+    "openingHours": "Mo-Sa 09:00-20:00"
   }
   </script>
 
@@ -33,7 +31,7 @@
       --primary-dark: #093256;
       --accent: #16a34a;
       --accent-dark: #15803d;
-      --bg: #f8fafc;
+      --bg: #f4f6f9;
       --card: #ffffff;
       --text: #1e293b;
       --muted: #64748b;
@@ -50,13 +48,8 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
-      padding-bottom: 80px;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
+      line-height: 1.5;
+      padding-bottom: 90px;
     }
 
     /* Header */
@@ -66,17 +59,18 @@
       position: sticky;
       top: 0;
       z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
     }
 
     .nav-container {
       max-width: 1140px;
       margin: 0 auto;
-      padding: 0.9rem 1.25rem;
+      padding: 0.85rem 1.2rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      flex-wrap: wrap;
       gap: 0.75rem;
+      flex-wrap: wrap;
     }
 
     .brand h1 {
@@ -86,7 +80,7 @@
     }
 
     .brand span {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--muted);
       display: block;
     }
@@ -95,7 +89,6 @@
       display: flex;
       gap: 0.5rem;
       align-items: center;
-      flex-wrap: wrap;
     }
 
     .btn {
@@ -103,17 +96,14 @@
       align-items: center;
       justify-content: center;
       gap: 0.4rem;
-      padding: 0.55rem 1rem;
-      border-radius: 6px;
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
       font-weight: 600;
       font-size: 0.88rem;
       cursor: pointer;
       border: none;
-      transition: background 0.2s ease, transform 0.1s ease;
-    }
-
-    .btn:active {
-      transform: scale(0.98);
+      text-decoration: none;
+      transition: 0.15s ease;
     }
 
     .btn-primary {
@@ -137,394 +127,416 @@
     .btn-lang {
       background: #e2e8f0;
       color: var(--text);
-      border: 1px solid #cbd5e1;
-    }
-
-    .btn-lang:hover {
-      background: #cbd5e1;
     }
 
     /* Hero */
     .hero {
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
       color: #fff;
-      padding: 3.2rem 1.25rem;
+      padding: 2.5rem 1.2rem;
       text-align: center;
     }
 
-    .hero-inner {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.16);
-      padding: 0.3rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      margin-bottom: 1rem;
-    }
-
     .hero h2 {
-      font-size: 1.95rem;
-      line-height: 1.25;
-      margin-bottom: 0.9rem;
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
     }
 
     .hero p {
       color: #e2e8f0;
-      font-size: 1.02rem;
-      margin-bottom: 1.6rem;
-    }
-
-    .hero-buttons {
-      display: flex;
-      justify-content: center;
-      gap: 0.8rem;
-      flex-wrap: wrap;
-    }
-
-    .hero .btn {
-      padding: 0.75rem 1.35rem;
-      font-size: 0.95rem;
-    }
-
-    .btn-outline-light {
-      border: 1.5px solid #fff;
-      color: #fff;
-      background: transparent;
-    }
-
-    .btn-outline-light:hover {
-      background: rgba(255, 255, 255, 0.12);
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 0.96rem;
     }
 
     /* Sections */
     section {
       max-width: 1140px;
       margin: 0 auto;
-      padding: 2.75rem 1.25rem;
+      padding: 2.2rem 1.2rem;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
     }
 
     .section-title {
-      font-size: 1.55rem;
+      font-size: 1.45rem;
       color: var(--primary-dark);
-      margin-bottom: 0.35rem;
     }
 
     .section-subtitle {
       color: var(--muted);
-      margin-bottom: 1.75rem;
-      font-size: 0.96rem;
+      font-size: 0.92rem;
     }
 
-    /* Industries Badges */
-    .industry-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin-bottom: 2rem;
-    }
-
-    .industry-pill {
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--primary-dark);
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
-    }
-
-    /* Product Grid */
-    .grid {
+    /* Blinkit-Style Product Grid */
+    .product-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
-      gap: 1.25rem;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.1rem;
     }
 
-    .card {
+    .product-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+      transition: transform 0.15s ease;
     }
 
-    .card-img {
-      width: 100%;
-      height: 175px;
-      object-fit: cover;
+    .product-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .product-img-wrap {
+      position: relative;
+      height: 155px;
       background: #e2e8f0;
+    }
+
+    .product-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
       display: block;
     }
 
-    .card-body {
-      padding: 1.25rem;
+    .unit-badge {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      background: rgba(15, 23, 42, 0.8);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 5px;
+    }
+
+    .product-info {
+      padding: 1rem;
       display: flex;
       flex-direction: column;
       flex-grow: 1;
       justify-content: space-between;
     }
 
-    .card-tag {
+    .product-cat {
       font-size: 0.72rem;
-      font-weight: 700;
       text-transform: uppercase;
+      font-weight: 700;
       color: var(--primary);
-      background: #e0f2fe;
-      padding: 0.2rem 0.55rem;
-      border-radius: 4px;
-      align-self: flex-start;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.25rem;
     }
 
-    .card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 0.45rem;
+    .product-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--text);
     }
 
-    .card p {
-      font-size: 0.9rem;
+    .product-desc {
+      font-size: 0.83rem;
       color: var(--muted);
-      margin-bottom: 1rem;
+      margin-bottom: 0.9rem;
     }
 
-    .card ul {
-      list-style: none;
-      font-size: 0.86rem;
-      margin-bottom: 1.1rem;
+    .product-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+      gap: 0.5rem;
     }
 
-    .card ul li {
-      padding: 0.18rem 0;
+    .price-box {
+      display: flex;
+      flex-direction: column;
     }
 
-    .card ul li::before {
-      content: "✓ ";
+    .price-tag {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+
+    .price-unit {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Blinkit ADD / Stepper Button */
+    .add-btn {
+      background: #f0fdf4;
       color: var(--accent);
+      border: 1.5px solid var(--accent);
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.42rem 1.05rem;
+      border-radius: 8px;
+      cursor: pointer;
+      min-width: 92px;
+      text-align: center;
+    }
+
+    .add-btn:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .stepper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      min-width: 92px;
+      overflow: hidden;
       font-weight: 700;
     }
 
-    /* Multi-Item Order Controls on Card */
-    .order-control {
+    .stepper button {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 0.35rem 0.65rem;
+      cursor: pointer;
+    }
+
+    .stepper button:hover {
+      background: var(--accent-dark);
+    }
+
+    .stepper span {
+      font-size: 0.9rem;
+      padding: 0 0.25rem;
+    }
+
+    /* Sticky Bottom Blinkit Cart Bar */
+    .bottom-cart-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 680px;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.85rem 1.2rem;
+      border-radius: 12px;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.35);
+      z-index: 300;
+      cursor: pointer;
+    }
+
+    .bottom-cart-bar.show {
+      display: flex;
+    }
+
+    .cart-bar-left strong {
+      display: block;
+      font-size: 0.96rem;
+    }
+
+    .cart-bar-left span {
+      font-size: 0.8rem;
+      opacity: 0.92;
+    }
+
+    .cart-bar-right {
+      font-weight: 700;
+      font-size: 0.96rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* Slide-Over Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      z-index: 400;
+    }
+
+    .drawer-backdrop.open {
+      display: block;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 100%;
+      max-width: 440px;
+      height: 100vh;
+      background: var(--card);
+      z-index: 500;
+      display: flex;
+      flex-direction: column;
+      transition: right 0.25s ease;
+      box-shadow: -6px 0 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .cart-drawer.open {
+      right: 0;
+    }
+
+    .drawer-header {
+      padding: 1rem 1.2rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--primary-dark);
+      color: #fff;
+    }
+
+    .close-drawer {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #fff;
+      font-size: 1.2rem;
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .drawer-body {
+      padding: 1.1rem;
+      overflow-y: auto;
+      flex-grow: 1;
+    }
+
+    .cart-item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cart-item-details strong {
+      display: block;
+      font-size: 0.94rem;
+    }
+
+    .cart-item-details span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .bill-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.35rem;
+    }
+
+    .bill-total {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 1rem;
+      border-top: 1px dashed #cbd5e1;
+      padding-top: 0.5rem;
+      margin-top: 0.4rem;
+      color: var(--primary-dark);
+    }
+
+    .checkout-form .form-group {
+      margin-bottom: 0.75rem;
+    }
+
+    .checkout-form label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .checkout-form input,
+    .checkout-form select {
+      width: 100%;
+      padding: 0.58rem 0.75rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+
+    .drawer-footer {
+      padding: 1rem 1.1rem;
       border-top: 1px solid var(--border);
-      padding-top: 0.9rem;
+      background: #f8fafc;
       display: flex;
       flex-direction: column;
       gap: 0.55rem;
     }
 
-    .qty-row {
-      display: flex;
-      gap: 0.5rem;
-      align-items: center;
-    }
-
-    .qty-row input {
-      width: 100%;
-      padding: 0.5rem 0.65rem;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      font-size: 0.88rem;
-    }
-
-    /* Size Chart Table */
-    .table-wrap {
-      overflow-x: auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      text-align: left;
-      font-size: 0.92rem;
-    }
-
-    th, td {
-      padding: 0.85rem 1rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    th {
-      background: #f1f5f9;
-      color: var(--primary-dark);
-      font-weight: 700;
-    }
-
-    tr:last-child td {
-      border-bottom: none;
-    }
-
-    /* Info & MOQ Strip */
-    .moq-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1rem;
-      margin-top: 1.5rem;
-    }
-
-    .moq-box {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
+    .success-banner {
+      display: none;
+      background: #dcfce7;
+      border: 1px solid #16a34a;
+      color: #14532d;
+      padding: 0.9rem;
       border-radius: 8px;
-      padding: 1.1rem;
-    }
-
-    .moq-box h4 {
-      color: var(--primary-dark);
-      margin-bottom: 0.3rem;
-      font-size: 1rem;
-    }
-
-    .moq-box p {
+      margin-top: 0.75rem;
       font-size: 0.88rem;
-      color: #334155;
     }
 
-    /* Two Column Quote & Location */
-    .two-col {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .box {
+    /* Store Location Section */
+    .store-box {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 1.5rem;
-    }
-
-    .form-group {
-      margin-bottom: 0.95rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.88rem;
-      font-weight: 600;
-      margin-bottom: 0.3rem;
-    }
-
-    .form-group input,
-    .form-group textarea {
-      width: 100%;
-      padding: 0.65rem 0.8rem;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      font-size: 0.94rem;
-      font-family: inherit;
-    }
-
-    .cart-summary-box {
-      background: #f0fdf4;
-      border: 1px dashed #16a34a;
-      padding: 0.85rem;
-      border-radius: 6px;
-      margin-bottom: 1rem;
-      font-size: 0.88rem;
-    }
-
-    .info-item {
-      margin-bottom: 1rem;
-    }
-
-    .info-item strong {
-      display: block;
-      font-size: 0.88rem;
-      color: var(--primary);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
     }
 
     .map-frame {
       width: 100%;
-      height: 200px;
+      height: 220px;
       border: 0;
       border-radius: 8px;
-      margin-top: 0.6rem;
     }
 
-    .qr-section {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-top: 1.1rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-    }
-
-    .qr-section img {
-      width: 82px;
-      height: 82px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 4px;
-      background: #fff;
-    }
-
-    /* Sticky Bottom WhatsApp Order Bar */
-    .floating-cart {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: var(--primary-dark);
-      color: #fff;
-      padding: 0.75rem 1.25rem;
-      display: none;
-      justify-content: space-between;
-      align-items: center;
-      z-index: 200;
-      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
-    }
-
-    .floating-cart.active {
-      display: flex;
-    }
-
-    .floating-cart-inner {
-      max-width: 1140px;
-      width: 100%;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-
-    /* Footer */
     footer {
       background: var(--primary-dark);
       color: #cbd5e1;
       text-align: center;
-      padding: 1.75rem 1.25rem;
-      font-size: 0.9rem;
-    }
-
-    footer strong {
-      color: #fff;
-    }
-
-    /* Print / PDF Styles */
-    @media print {
-      header, .hero-buttons, .order-control, .floating-cart, #quote form, .map-frame {
-        display: none !important;
-      }
-      body {
-        background: #fff;
-        padding-bottom: 0;
-      }
-      .card {
-        break-inside: avoid;
-      }
+      padding: 1.5rem 1rem;
+      font-size: 0.88rem;
     }
   </style>
 </head>
@@ -535,152 +547,48 @@
     <div class="nav-container">
       <div class="brand">
         <h1 data-en="Sachin Plastic & Packaging Wholesaler" data-hi="सचिन प्लास्टिक एंड पैकेजिंग होलसेलर">Sachin Plastic & Packaging Wholesaler</h1>
-        <span data-en="SardarGunj, Dalsingsarai, Bihar" data-hi="सरदारगंज, दलसिंहसराय, बिहार">SardarGunj, Dalsingsarai, Bihar</span>
+        <span data-en="Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114" data-hi="बस स्टैंड रोड, सरदारगंज, दलसिंहसराय, बिहार 848114">Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</span>
       </div>
       <div class="nav-actions">
-        <button type="button" class="btn btn-lang" onclick="toggleLanguage()" id="langBtn">हिंदी में देखें</button>
-        <a href="tel:+918873159540" class="btn btn-primary" data-en="Call Shop" data-hi="कॉल करें">Call Shop</a>
-        <a href="https://wa.me/918873159540?text=Hello%20Sachin%20Plastic%20%26%20Packaging%20Wholesaler%2C%20I%20want%20to%20enquire%20about%20wholesale%20rates." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
+        <button type="button" class="btn btn-lang" onclick="toggleLanguage()" id="langBtn">हिंदी</button>
+        <button type="button" class="btn btn-primary" onclick="openCartDrawer()">
+          🛒 <span data-en="Cart" data-hi="कार्ट">Cart</span> (<span id="headerCartCount">0</span>)
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero -->
   <div class="hero">
-    <div class="hero-inner">
-      <div class="badge" data-en="Wholesale & Bulk Supply • Dalsingsarai (848114)" data-hi="थोक और बल्क सप्लाई • दलसिंहसराय (848114)">Wholesale & Bulk Supply • Dalsingsarai (848114)</div>
-      <h2 data-en="Reliable Plastic & Packaging Supplies at Wholesale Rates" data-hi="थोक रेट पर भरोसेमंद प्लास्टिक और पैकेजिंग सामान">Reliable Plastic & Packaging Supplies at Wholesale Rates</h2>
-      <p data-en="Ready stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and packaging rolls for retailers, kirana stores, mills, and businesses." data-hi="किराना दुकानों, आटा-दाल मिलों, गारमेंट शॉप्स और व्यापारियों के लिए पॉलीथीन बैग, बोरी (PP Sacks), टेप और पैकेजिंग रोल का पूरा स्टॉक।">Ready stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and packaging rolls for retailers, kirana stores, mills, and businesses.</p>
-      <div class="hero-buttons">
-        <a href="#products" class="btn btn-whatsapp" data-en="Build Bulk Order List" data-hi="थोक ऑर्डर लिस्ट बनाएं">Build Bulk Order List</a>
-        <button type="button" onclick="window.print()" class="btn btn-outline-light" data-en="Download Stock List (PDF)" data-hi="स्टॉक लिस्ट डाउनलोड करें (PDF)">Download Stock List (PDF)</button>
-      </div>
-    </div>
+    <h2 data-en="Wholesale Packaging & Plastic Supplies" data-hi="थोक पैकेजिंग और प्लास्टिक सप्लाई">Wholesale Packaging & Plastic Supplies</h2>
+    <p data-en="Select items below to build your wholesale cart and place your order directly on WhatsApp or via instant online order." data-hi="नीचे दिए गए सामान को कार्ट में जोड़ें और सीधे व्हाट्सएप या ऑनलाइन ऑर्डर भेजें।">Select items below to build your wholesale cart and place your order directly on WhatsApp or via instant online order.</p>
   </div>
 
-  <!-- Products & Multi-Item Cart Builder -->
-  <section id="products">
-    <h2 class="section-title" data-en="Wholesale Product Catalogue" data-hi="थोक प्रोडक्ट कैटलॉग">Wholesale Product Catalogue</h2>
-    <p class="section-subtitle" data-en="Enter quantities for the items you need and send a combined order inquiry directly to WhatsApp." data-hi="नीचे दिए गए सामान की मात्रा (Quantity) भरें और एक साथ पूरी लिस्ट व्हाट्सएप पर भेजें।">Enter quantities for the items you need and send a combined order inquiry directly to WhatsApp.</p>
-
-    <!-- Industries Served -->
-    <div class="industry-strip">
-      <span class="industry-pill" data-en="🏪 Kirana & Grocery Stores" data-hi="🏪 किराना और जनरल स्टोर">🏪 Kirana & Grocery Stores</span>
-      <span class="industry-pill" data-en="🌾 Grain & Flour Mills" data-hi="🌾 गल्ला और आटा मिल">🌾 Grain & Flour Mills</span>
-      <span class="industry-pill" data-en="👕 Garment & Retail Shops" data-hi="👕 कपड़ा और रिटेल दुकान">👕 Garment & Retail Shops</span>
-      <span class="industry-pill" data-en="📦 Courier & Transport Packers" data-hi="📦 ट्रांसपोर्ट और पैकिंग">📦 Courier & Transport Packers</span>
-      <span class="industry-pill" data-en="🔩 Hardware & Industrial" data-hi="🔩 हार्डवेयर और इंडस्ट्रियल">🔩 Hardware & Industrial</span>
-    </div>
-
-    <div class="grid">
-      <!-- Item 1: Polythene Bags -->
-      <div class="card">
-        <img
-          class="card-img"
-          src="https://images.unsplash.com/photo-1597484661973-ee6cd0b6482c?auto=format&fit=crop&w=600&q=80"
-          alt="Wholesale Polythene Bags"
-          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>Polythene Bags (Bulk)</text></svg>'"
-        />
-        <div class="card-body">
-          <div>
-            <span class="card-tag" data-en="Bulk Bundles" data-hi="थोक बंडल">Bulk Bundles</span>
-            <h3 data-en="Polythene Bags" data-hi="पॉलीथीन बैग (Polythene Bags)">Polythene Bags</h3>
-            <p data-en="High-clarity LDPE & durable HM-HDPE carry bags and grocery packaging pouches." data-hi="किराना, सब्जी, मिठाई और जनरल पैकिंग के लिए मजबूत पॉलीथीन बैग।">High-clarity LDPE & durable HM-HDPE carry bags and grocery packaging pouches.</p>
-            <ul>
-              <li data-en="All standard sizes (8x10 to 20x26)" data-hi="सभी साइज उपलब्ध (8x10 से 20x26)">All standard sizes (8x10 to 20x26)</li>
-              <li data-en="Plain & Gusseted pouches" data-hi="प्लेन और गसेट पाउच">Plain & Gusseted pouches</li>
-            </ul>
-          </div>
-          <div class="order-control">
-            <div class="qty-row">
-              <input type="text" id="qty-poly" placeholder="e.g., 25 kg (12x16)" oninput="updateCart()" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Item 2: Woven Bags -->
-      <div class="card">
-        <img
-          class="card-img"
-          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80"
-          alt="PP Woven Sacks and Bags"
-          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>PP Woven Bags / Sacks</text></svg>'"
-        />
-        <div class="card-body">
-          <div>
-            <span class="card-tag" data-en="Heavy Duty" data-hi="हैवी ड्यूटी">Heavy Duty</span>
-            <h3 data-en="Woven Bags (PP Sacks)" data-hi="प्लास्टिक बोरी (PP Woven Bags)">Woven Bags (PP Sacks)</h3>
-            <p data-en="Tear-resistant polypropylene woven sacks for grains, flour, pulses, and fertilizers." data-hi="अनाज, आटा, दाल, खाद और भारी सामान के लिए मजबूत पीपी बोरी।">Tear-resistant polypropylene woven sacks for grains, flour, pulses, and fertilizers.</p>
-            <ul>
-              <li data-en="10 kg, 25 kg & 50 kg capacity" data-hi="10 किलो, 25 किलो और 50 किलो क्षमता">10 kg, 25 kg & 50 kg capacity</li>
-              <li data-en="Laminated & Unlaminated options" data-hi="लेमिनेटेड और बिना लेमिनेटेड">Laminated & Unlaminated options</li>
-            </ul>
-          </div>
-          <div class="order-control">
-            <div class="qty-row">
-              <input type="text" id="qty-woven" placeholder="e.g., 200 pcs (50 kg)" oninput="updateCart()" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Item 3: Adhesive Tapes -->
-      <div class="card">
-        <img
-          class="card-img"
-          src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=600&q=80"
-          alt="BOPP Packaging Adhesive Tapes"
-          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>BOPP Adhesive Tapes</text></svg>'"
-        />
-        <div class="card-body">
-          <div>
-            <span class="card-tag" data-en="Carton Sealing" data-hi="कार्टन सीलिंग">Carton Sealing</span>
-            <h3 data-en="Adhesive Tapes (BOPP)" data-hi="पैकिंग टेप (Adhesive Tapes)">Adhesive Tapes (BOPP)</h3>
-            <p data-en="Strong-grip transparent and brown box sealing tapes for dispatch and shop use." data-hi="कार्टन और पार्सल पैकिंग के लिए मजबूत चिपकने वाला ट्रांसपेरेंट और ब्राउन टेप।">Strong-grip transparent and brown box sealing tapes for dispatch and shop use.</p>
-            <ul>
-              <li data-en="1-inch, 2-inch & 3-inch widths" data-hi="1 इंच, 2 इंच और 3 इंच चौड़ाई">1-inch, 2-inch & 3-inch widths</li>
-              <li data-en="Single roll & full box rates" data-hi="सिंगल रोल और पूरी पेटी उपलब्ध">Single roll & full box rates</li>
-            </ul>
-          </div>
-          <div class="order-control">
-            <div class="qty-row">
-              <input type="text" id="qty-tape" placeholder="e.g., 2 boxes (2-inch Brown)" oninput="updateCart()" />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Item 4: Stretch Film & Rolls -->
-      <div class="card">
-        <img
-          class="card-img"
-          src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80"
-          alt="Plastic Packaging Rolls and Stretch Film"
-          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>Stretch Film &amp; Rolls</text></svg>'"
-        />
-        <div class="card-body">
-          <div>
-            <span class="card-tag" data-en="Protective Wrap" data-hi="प्रोटेक्टिव रैप">Protective Wrap</span>
-            <h3 data-en="Packaging Rolls & Sheets" data-hi="पैकेजिंग रोल और शीट">Packaging Rolls & Sheets</h3>
-            <p data-en="Stretch wrap films and plastic sheets to protect goods from dust and moisture." data-hi="सामान को धूल और नमी से बचाने के लिए स्ट्रेच फिल्म और प्लास्टिक शीट रोल।">Stretch wrap films and plastic sheets to protect goods from dust and moisture.</p>
-            <ul>
-              <li data-en="Manual & machine stretch rolls" data-hi="मैनुअल और मशीन स्ट्रेच रोल">Manual & machine stretch rolls</li>
-              <li data-en="Heavy gauge polythene sheets" data-hi="मोटे गेज की प्लास्टिक शीट">Heavy gauge polythene sheets</li>
-            </ul>
-          </div>
-          <div class="order-control">
-            <div class="qty-row">
-              <input type="text" id="qty-roll" placeholder="e.g., 4 rolls stretch film" oninput="updateCart()" />
-            </div>
-          </div>
-        </div>
+  <!-- Demo Wholesale Product Catalogue -->
+  <section>
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" data-en="Wholesale Catalogue (Demo Stock)" data-hi="थोक कैटलॉग (डेमो स्टॉक)">Wholesale Catalogue (Demo Stock)</h2>
+        <p class="section-subtitle" data-en="Tap ADD to add bundles/boxes to your cart. Adjust quantities anytime." data-hi="बंडल या पेटी जोड़ने के लिए ADD पर क्लिक करें।">Tap ADD to add bundles/boxes to your cart. Adjust quantities anytime.</p>
       </div>
     </div>
 
-    <!-- MOQ & Delivery Info -->
-    <div class="moq-grid">
-      <div class="moq-box">
-        <h4 data-en="📦 Wholesale Minimum Order" data-hi="📦 न्यूनतम थोक ऑर्डर">📦 Wholesale Minimum Order</h4>
-        <p data-en="Bulk pricing starts from 1 full bundle / 1 carton box. Mixed retail-wholesale orders welcome at store." data-hi="थोक रेट 1 पूरे बंडल या 1 कार्टन बॉक्स से शुरू होते हैं। दुकान पर मिक्स ऑर्डर भी उपलब्ध हैं।">Bulk pricing starts from 1 full bundle / 1 carton box. Mixed retail-wholesale orders welcome at store.</p>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- Shop Location & Timings -->
+  <section>
+    <div class="store-box">
+      <div>
+        <h3 class="section-title" style="margin-bottom: 0.75rem;" data-en="Visit Our Wholesale Shop" data-hi="हमारी थोक दुकान पर आएं">Visit Our Wholesale Shop</h3>
+        <p style="margin-bottom: 0.6rem;"><strong>Address:</strong> Sachin Plastic, Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</p>
+        <p style="margin-bottom: 0.6rem;"><strong>Timings:</strong> Monday – Saturday, 9:00 AM – 8:00 PM</p>
+        <p style="margin-bottom: 1rem;"><strong>Phone / WhatsApp:</strong> +91 98765 43210</p>
+        <a href="tel:+919876543210" class="btn btn-primary" data-en="Call Shop Now" data-hi="अभी कॉल करें">Call Shop Now</a>
       </div>
+      <div>
+        <iframe
+          class="map-frame"
+          title="Sachin Plastic Location"
+          loading="lazy"
+          src="
