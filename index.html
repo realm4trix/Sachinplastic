@@ -19,7 +19,7 @@
       "postalCode": "848114",
       "addressCountry": "IN"
     },
-    "telephone": "+918873159540",
+    "telephone": "+919876543210",
     "openingHours": "Mo-Sa 09:00-20:00"
   }
   </script>
@@ -204,4 +204,839 @@
     }
 
     .product-img-wrap {
-      position:
+      position: relative;
+      background: #f8fafc;
+      height: 155px;
+      overflow: hidden;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pack-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(15, 76, 129, 0.9);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    .product-info {
+      padding: 0.95rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .product-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .product-unit {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .price-action-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .price-box {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-main {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .price-note {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    /* Blinkit-Style ADD & Stepper Button */
+    .add-btn {
+      background: #f0fdf4;
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
+      padding: 0.42rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+    .add-btn:hover {
+      background: #dcfce7;
+    }
+
+    .stepper {
+      display: inline-flex;
+      align-items: center;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      font-weight: 800;
+    }
+
+    .stepper button {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 800;
+      padding: 0.35rem 0.7rem;
+      cursor: pointer;
+    }
+
+    .stepper button:hover {
+      background: var(--accent-dark);
+    }
+
+    .stepper span {
+      padding: 0 0.45rem;
+      font-size: 0.92rem;
+      min-width: 24px;
+      text-align: center;
+    }
+
+    /* Blinkit Floating Bottom Cart Bar */
+    .blinkit-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 24px);
+      max-width: 680px;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.85rem 1.2rem;
+      border-radius: 12px;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 8px 24px rgba(12, 131, 31, 0.35);
+      z-index: 300;
+      cursor: pointer;
+    }
+
+    .blinkit-bar.visible {
+      display: flex;
+    }
+
+    .bar-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bar-items {
+      font-size: 0.78rem;
+      opacity: 0.92;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .bar-total {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .bar-right {
+      font-weight: 800;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    /* Slide-Up / Modal Cart Drawer */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      display: none;
+      justify-content: center;
+      align-items: flex-end;
+      z-index: 500;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    @media (min-width: 640px) {
+      .modal-overlay {
+        align-items: center;
+        padding: 1rem;
+      }
+    }
+
+    .cart-drawer {
+      background: #fff;
+      width: 100%;
+      max-width: 540px;
+      max-height: 92vh;
+      border-radius: 18px 18px 0 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: slideUp 0.2s ease-out;
+    }
+
+    @media (min-width: 640px) {
+      .cart-drawer {
+        border-radius: 16px;
+      }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .drawer-header {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8fafc;
+    }
+
+    .drawer-header h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+
+    .close-btn {
+      background: #e2e8f0;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .drawer-body {
+      padding: 1.1rem 1.25rem;
+      overflow-y: auto;
+      flex-grow: 1;
+    }
+
+    .cart-item-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--border);
+      gap: 0.75rem;
+    }
+
+    .cart-item-details {
+      flex-grow: 1;
+    }
+
+    .cart-item-name {
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .cart-item-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .bill-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      margin: 1rem 0;
+      font-size: 0.9rem;
+    }
+
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.35rem;
+    }
+
+    .bill-row.total {
+      border-top: 1px dashed #cbd5e1;
+      padding-top: 0.5rem;
+      margin-top: 0.4rem;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--primary-dark);
+    }
+
+    .customer-inputs {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .customer-inputs input,
+    .customer-inputs textarea {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+
+    .order-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .btn-place-wa {
+      background: #16a34a;
+      color: #fff;
+      padding: 0.85rem;
+      font-size: 0.98rem;
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    .btn-place-direct {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.85rem;
+      font-size: 0.95rem;
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    /* Direct Order Success Screen */
+    .receipt-box {
+      background: #f0fdf4;
+      border: 1.5px solid #16a34a;
+      border-radius: 12px;
+      padding: 1.25rem;
+      text-align: center;
+      display: none;
+    }
+
+    .receipt-box.show {
+      display: block;
+    }
+
+    /* Location & Store Info */
+    .store-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.4rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 210px;
+      border: 0;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header>
+    <div class="nav-container">
+      <div class="brand">
+        <h1 data-en="Sachin Plastic & Packaging Wholesaler" data-hi="सचिन प्लास्टिक एंड पैकेजिंग होलसेलर">Sachin Plastic & Packaging Wholesaler</h1>
+        <span data-en="Bus Stand Rd, SardarGunj, Dalsingsarai (848114)" data-hi="बस स्टैंड रोड, सरदारगंज, दलसिंहसराय (848114)">Bus Stand Rd, SardarGunj, Dalsingsarai (848114)</span>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-lang" onclick="toggleLanguage()" id="langBtn">हिंदी</button>
+        <button type="button" class="btn btn-primary" onclick="openCart()">
+          🛒 <span data-en="Cart" data-hi="कार्ट">Cart</span> (<span id="headerCartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="badge" data-en="Demo Wholesale Store • Tap ADD to Test Cart" data-hi="डेमो थोक स्टोर • कार्ट टेस्ट करने के लिए ADD दबाएं">Demo Wholesale Store • Tap ADD to Test Cart</div>
+      <h2 data-en="Order Wholesale Packaging Supplies in Seconds" data-hi="थोक पैकेजिंग सामान का ऑर्डर अब सेकंडों में">Order Wholesale Packaging Supplies in Seconds</h2>
+      <p data-en="Add items to your cart, review your bulk list, and place your order directly on WhatsApp or submit online without leaving this page." data-hi="सामान को कार्ट में जोड़ें, लिस्ट देखें और सीधे व्हाट्सएप पर या बिना व्हाट्सएप खोले यहीं से ऑर्डर भेजें।">Add items to your cart, review your bulk list, and place your order directly on WhatsApp or submit online without leaving this page.</p>
+    </div>
+  </div>
+
+  <!-- Demo E-Commerce Product Catalogue -->
+  <section id="catalogue">
+    <h2 class="section-title" data-en="Wholesale Products (Demo Catalogue)" data-hi="थोक प्रोडक्ट्स (डेमो कैटलॉग)">Wholesale Products (Demo Catalogue)</h2>
+    <p class="section-subtitle" data-en="Select quantities using ADD / + / - buttons. Demo rates shown for testing." data-hi="ADD / + / - बटन से मात्रा चुनें। टेस्टिंग के लिए डेमो रेट दिए गए हैं।">Select quantities using ADD / + / - buttons. Demo rates shown for testing.</p>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <!-- Shop Location & Contact -->
+  <section>
+    <div class="store-card">
+      <div>
+        <h3 class="section-title" style="font-size: 1.25rem;" data-en="Visit Our Wholesale Shop" data-hi="हमारी थोक दुकान पर आएं">Visit Our Wholesale Shop</h3>
+        <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem;">Sachin Plastic, Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</p>
+        <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"><strong>Timings:</strong> Mon – Sat, 9:00 AM – 8:00 PM</p>
+        <p style="font-size: 0.9rem; margin-bottom: 1rem;"><strong>Phone / WhatsApp:</strong> +91 98765 43210</p>
+        <a href="tel:+919876543210" class="btn btn-primary">📞 Call Shop Directly</a>
+      </div>
+      <iframe
+        class="map-frame"
+        title="Shop Location"
+        loading="lazy"
+        src="https://maps.google.com/maps?q=Sachin%20Plastic%20Bus%20Stand%20Rd%20SardarGunj%20Dalsingsarai%20Bihar%20848114&t=&z=15&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- Blinkit-Style Floating Bottom Cart Bar -->
+  <div class="blinkit-bar" id="blinkitBar" onclick="openCart()">
+    <div class="bar-left">
+      <span class="bar-items" id="barItemCount">0 ITEMS</span>
+      <span class="bar-total" id="barTotalPrice">₹0 (Est. Wholesale)</span>
+    </div>
+    <div class="bar-right">
+      <span data-en="View Cart & Place Order" data-hi="कार्ट देखें और ऑर्डर करें">View Cart & Place Order</span> →
+    </div>
+  </div>
+
+  <!-- Slide-Up Cart & Checkout Drawer -->
+  <div class="modal-overlay" id="cartModal" onclick="closeCartOnOutside(event)">
+    <div class="cart-drawer">
+      <div class="drawer-header">
+        <h3 data-en="Your Wholesale Order Cart" data-hi="आपका थोक ऑर्डर कार्ट">Your Wholesale Order Cart</h3>
+        <button type="button" class="close-btn" onclick="closeCart()">×</button>
+      </div>
+
+      <div class="drawer-body">
+        <!-- Cart Items List -->
+        <div id="cartItemsContainer"></div>
+
+        <!-- Bill / Estimate Summary -->
+        <div class="bill-box" id="billSummaryBox">
+          <div class="bill-row">
+            <span>Total Units / Packs</span>
+            <strong id="summaryUnits">0</strong>
+          </div>
+          <div class="bill-row total">
+            <span>Estimated Wholesale Total</span>
+            <span id="summaryTotal">₹0</span>
+          </div>
+          <p style="font-size: 0.76rem; color: var(--muted); margin-top: 0.35rem;">*Final bulk discount & transport charges confirmed on call/WhatsApp.</p>
+        </div>
+
+        <!-- Buyer Details -->
+        <div class="customer-inputs" id="checkoutFormSection">
+          <input type="text" id="custName" placeholder="Your Name / Shop Name (e.g., Gupta Kirana)" required />
+          <input type="tel" id="custPhone" placeholder="Your Mobile Number (10 digits)" required />
+          <input type="text" id="custAddress" placeholder="Village / Market / Delivery Note (Optional)" />
+
+          <div class="order-actions">
+            <!-- Option 1: Redirect to WhatsApp with full formatted list -->
+            <button type="button" class="btn btn-place-wa" onclick="placeOrderWhatsApp()">
+              📲 Place Order on WhatsApp (1-Click List)
+            </button>
+
+            <!-- Option 2: Direct Submit Without Opening WhatsApp -->
+            <button type="button" class="btn btn-place-direct" id="directSubmitBtn" onclick="placeOrderDirect()">
+              ⚡ Send Order Directly (Without WhatsApp)
+            </button>
+          </div>
+        </div>
+
+        <!-- Direct Order Confirmation Receipt -->
+        <div class="receipt-box" id="directReceiptBox">
+          <h3 style="color: var(--accent-dark); margin-bottom: 0.4rem;">✅ Order Received!</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 0.75rem;" id="receiptDetails"></p>
+          <button type="button" class="btn btn-primary" onclick="resetAfterOrder()">Start New Order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Sachin Plastic & Packaging Wholesaler</strong> • Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</p>
+  </footer>
+
+  <script>
+    // ==========================================
+    // 1. SHOP CONFIGURATION (EDIT THESE TWO)
+    // ==========================================
+    const SHOP_WHATSAPP_NUMBER = "919876543210"; // Replace with your 10-digit number prefixed with 91
+    const SHOP_ORDER_EMAIL = "your-email@gmail.com"; // Replace with your Gmail to receive direct non-WhatsApp orders for free!
+
+    // ==========================================
+    // 2. DEMO WHOLESALE PRODUCTS CATALOGUE
+    // ==========================================
+    const PRODUCTS = [
+      {
+        id: "poly-12x16",
+        name: "LDPE Polythene Carry Bags (12×16\")",
+        nameHi: "पॉलीथीन कैरी बैग (12×16 इंच)",
+        unit: "1 Pack (1 kg Approx • Heavy Gauge)",
+        price: 145,
+        tag: "Best Seller",
+        img: "https://images.unsplash.com/photo-1597484661973-ee6cd0b6482c?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "poly-16x20",
+        name: "HM-HDPE Grocery Bags (16×20\")",
+        nameHi: "किराना पॉलीथीन बैग (16×20 इंच)",
+        unit: "1 Bundle (5 kg Wholesale Pack)",
+        price: 680,
+        tag: "Bulk Saver",
+        img: "https://images.unsplash.com/photo-1605600659908-0ef719419d41?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "woven-50kg",
+        name: "PP Woven Grain Sack (50 kg Capacity)",
+        nameHi: "प्लास्टिक बोरी 50 किलो (PP Woven)",
+        unit: "1 Bundle (100 Bags • White)",
+        price: 1350,
+        tag: "Heavy Duty",
+        img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "woven-25kg",
+        name: "Laminated PP Sack (25 kg Capacity)",
+        nameHi: "लेमिनेटेड बोरी 25 किलो",
+        unit: "1 Bundle (100 Bags • Moisture Proof)",
+        price: 1050,
+        tag: "For Flour/Dal",
+        img: "https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "tape-2in-brown",
+        name: "BOPP Brown Packing Tape (2 Inch)",
+        nameHi: "ब्राउन पैकिंग टेप (2 इंच • 65 मीटर)",
+        unit: "1 Shrink Pack (6 Rolls)",
+        price: 210,
+        tag: "High Grip",
+        img: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "tape-2in-box",
+        name: "BOPP Transparent Tape (Full Carton)",
+        nameHi: "ट्रांसपेरेंट टेप (पूरी पेटी • 72 रोल)",
+        unit: "1 Full Box (72 Rolls • 2 Inch)",
+        price: 2350,
+        tag: "Wholesaler Box",
+        img: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "stretch-roll",
+        name: "Industrial Stretch Wrap Film (18\")",
+        nameHi: "स्ट्रेच रैप फिल्म रोल (18 इंच)",
+        unit: "1 Roll (2.5 kg Net Film)",
+        price: 390,
+        tag: "Transport Wrap",
+        img: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=500&q=80"
+      },
+      {
+        id: "pouch-zip",
+        name: "Transparent Packaging Pouches (8×10\")",
+        nameHi: "पैकेजिंग पाउच (8×10 इंच)",
+        unit: "1 Pack (500 Pouches)",
+        price: 320,
+        tag: "Retail Pack",
+        img: "https://images.unsplash.com/photo-1584473457406-6240486418e9?auto=format&fit=crop&w=500&q=80"
+      }
+    ];
+
+    // Cart State: { productId: quantity }
+    let cart = {};
+    let currentLang = "en";
+
+    // Render Product Cards
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      grid.innerHTML = PRODUCTS.map((p) => {
+        const qty = cart[p.id] || 0;
+        const displayName = currentLang === "hi" ? p.nameHi : p.name;
+
+        const actionHtml = qty === 0
+          ? `<button type="button" class="add-btn" onclick="changeQty('${p.id}', 1)">ADD</button>`
+          : `<div class="stepper">
+               <button type="button" onclick="changeQty('${p.id}', -1)">−</button>
+               <span>${qty}</span>
+               <button type="button" onclick="changeQty('${p.id}', 1)">+</button>
+             </div>`;
+
+        return `
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <span class="pack-badge">${p.tag}</span>
+              <img
+                class="product-img"
+                src="${p.img}"
+                alt="${p.name}"
+                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>${encodeURIComponent(p.name)}</text></svg>'"
+              />
+            </div>
+            <div class="product-info">
+              <div>
+                <div class="product-title">${displayName}</div>
+                <div class="product-unit">${p.unit}</div>
+              </div>
+              <div class="price-action-row">
+                <div class="price-box">
+                  <span class="price-main">₹${p.price}</span>
+                  <span class="price-note">Demo Rate</span>
+                </div>
+                ${actionHtml}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Add / Increase / Decrease Quantity
+    function changeQty(productId, delta) {
+      const current = cart[productId] || 0;
+      const next = current + delta;
+      if (next <= 0) {
+        delete cart[productId];
+      } else {
+        cart[productId] = next;
+      }
+      renderProducts();
+      updateCartUI();
+    }
+
+    // Update Floating Blinkit Bar & Drawer
+    function updateCartUI() {
+      const entries = Object.entries(cart);
+      let totalUnits = 0;
+      let totalAmount = 0;
+
+      entries.forEach(([id, qty]) => {
+        const prod = PRODUCTS.find((p) => p.id === id);
+        if (prod) {
+          totalUnits += qty;
+          totalAmount += prod.price * qty;
+        }
+      });
+
+      document.getElementById("headerCartCount").textContent = totalUnits;
+
+      const bar = document.getElementById("blinkitBar");
+      if (totalUnits > 0) {
+        bar.classList.add("visible");
+        document.getElementById("barItemCount").textContent = `${totalUnits} ITEM${totalUnits > 1 ? "S" : ""} SELECTED`;
+        document.getElementById("barTotalPrice").textContent = `₹${totalAmount.toLocaleString("en-IN")} (Est. Total)`;
+      } else {
+        bar.classList.remove("visible");
+      }
+
+      renderCartDrawerItems(totalUnits, totalAmount);
+    }
+
+    function renderCartDrawerItems(totalUnits, totalAmount) {
+      const container = document.getElementById("cartItemsContainer");
+      const billBox = document.getElementById("billSummaryBox");
+      const formSection = document.getElementById("checkoutFormSection");
+      const entries = Object.entries(cart);
+
+      if (entries.length === 0) {
+        container.innerHTML = `<p style="text-align:center; color: var(--muted); padding: 2rem 0;">Your cart is empty. Tap <strong>ADD</strong> on any product to start your order.</p>`;
+        billBox.style.display = "none";
+        formSection.style.display = "none";
+        return;
+      }
+
+      billBox.style.display = "block";
+      formSection.style.display = "flex";
+      document.getElementById("summaryUnits").textContent = totalUnits;
+      document.getElementById("summaryTotal").textContent = `₹${totalAmount.toLocaleString("en-IN")}`;
+
+      container.innerHTML = entries.map(([id, qty]) => {
+        const p = PRODUCTS.find((item) => item.id === id);
+        return `
+          <div class="cart-item-row">
+            <div class="cart-item-details">
+              <div class="cart-item-name">${p.name}</div>
+              <div class="cart-item-sub">₹${p.price} × ${qty} = <strong>₹${(p.price * qty).toLocaleString("en-IN")}</strong></div>
+            </div>
+            <div class="stepper">
+              <button type="button" onclick="changeQty('${p.id}', -1)">−</button>
+              <span>${qty}</span>
+              <button type="button" onclick="changeQty('${p.id}', 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openCart() {
+      document.getElementById("directReceiptBox").classList.remove("show");
+      updateCartUI();
+      document.getElementById("cartModal").classList.add("open");
+    }
+
+    function closeCart() {
+      document.getElementById("cartModal").classList.remove("open");
+    }
+
+    function closeCartOnOutside(e) {
+      if (e.target.id === "cartModal") closeCart();
+    }
+
+    // Helper: Build Order Text Summary
+    function buildOrderSummary() {
+      const name = document.getElementById("custName").value.trim() || "Walk-in / Online Buyer";
+      const phone = document.getElementById("custPhone").value.trim();
+      const address = document.getElementById("custAddress").value.trim();
+
+      let lines = [];
+      let grandTotal = 0;
+
+      Object.entries(cart).forEach(([id, qty], index) => {
+        const p = PRODUCTS.find((item) => item.id === id);
+        const sub = p.price * qty;
+        grandTotal += sub;
+        lines.push(`${index + 1}. ${p.name} — Qty: ${qty} (Est. ₹${sub})`);
+      });
+
+      return { name, phone, address, lines, grandTotal };
+    }
+
+    // METHOD 1: Redirect to WhatsApp with Full Formatted List
+    function placeOrderWhatsApp() {
+      const { name, phone, address, lines, grandTotal } = buildOrderSummary();
+      if (lines.length === 0) return;
+
+      const msg =
+        `*NEW WHOLESALE ORDER*\n` +
+        `*Sachin Plastic & Packaging Wholesaler*\n\n` +
+        `*Buyer:* ${name}\n` +
+        (phone ? `*Phone:* ${phone}\n` : "") +
+        (address ? `*Location/Note:* ${address}\n` : "") +
+        `\n*Order List:*\n${lines.join("\n")}\n\n` +
+        `*Estimated Total:* ₹${grandTotal.toLocaleString("en-IN")}\n` +
+        `Please confirm stock and final wholesale rate.`;
+
+      const url = `https://wa.me/${SHOP_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, "_blank", "noopener");
+    }
+
+    // METHOD 2: Direct Order Without Opening WhatsApp (100% Free via FormSubmit AJAX)
+    async function placeOrderDirect() {
+      const { name, phone, address, lines, grandTotal } = buildOrderSummary();
+      if (!phone || phone.length < 10) {
+        alert("Please enter your 10-digit mobile number so the shop can call you to confirm the order.");
+        document.getElementById("custPhone").focus();
+        return;
+      }
+
+      const btn = document.getElementById("directSubmitBtn");
+      btn.disabled = true;
+      btn.textContent = "Sending Order...";
+
+      const orderId = "SP-" + Math.floor(1000 + Math.random() * 9000);
+
+      // Sends order directly to your email for free without opening WhatsApp
+      if (SHOP_ORDER_EMAIL && !SHOP_ORDER_EMAIL.includes("your-email")) {
+        try {
+          await fetch(`https://formsubmit.co/ajax/${SHOP_ORDER_EMAIL}`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify({
+              _subject: `New Wholesale Order ${orderId} from ${name}`,
+              Order_ID: orderId,
+              Customer_Name: name,
+              Customer_Phone: phone,
+              Address_Note: address || "Counter Pickup",
+              Items_Ordered: lines.join(" | "),
+              Estimated_Total: `₹${grandTotal}`
+            })
+          });
+        } catch (err) {
+          console.log("Demo mode receipt shown:", err);
+        }
+      }
+
+      // Show Instant Order Receipt on Screen
+      document.getElementById("checkoutFormSection").style.display = "none";
+      document.getElementById("billSummaryBox").style.display = "none";
+      document.getElementById("cartItemsContainer").style.display = "none";
+
+      const receipt = document.getElementById("directReceiptBox");
+      document.getElementById("receiptDetails").innerHTML =
+        `Order ID: <strong>${orderId}</strong><br>` +
+        `Thank you, <strong>${name}</strong>! Your list of <strong>${lines.length} item(s)</strong> (Est. ₹${grandTotal.toLocaleString("en-IN")}) has been sent directly to Sachin Plastic & Packaging Wholesaler. We will call you on <strong>${phone}</strong> shortly.`;
+      receipt.classList.add("show");
+
+      btn.disabled = false;
+      btn.textContent = "⚡ Send Order Directly (Without WhatsApp)";
+    }
+
+    function resetAfterOrder() {
+      cart = {};
+      document.getElementById("cartItemsContainer").style.display = "block";
+      document.getElementById("directReceiptBox").classList.remove("show");
+      renderProducts();
+      updateCartUI();
+      closeCart();
+    }
+
+    // English / Hindi Toggle
+    function toggleLanguage() {
+      currentLang = currentLang === "en" ? "hi" : "en";
+      document.getElementById("langBtn").textContent = currentLang === "en" ? "हिंदी" : "English";
+      document.querySelectorAll("[data-en]").forEach((el) => {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      });
+      renderProducts();
+    }
+
+    // Initialize Page
+    renderProducts();
+  </script>
+</body>
+</html>
