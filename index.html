@@ -3,8 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sachin Plastic & Packaging Wholesaler | Dalsingsarai</title>
-  <meta name="description" content="Wholesale supplier of polythene bags, PP woven bags, BOPP adhesive tapes, and packaging materials at Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar." />
+  <title>Sachin Plastic & Packaging Wholesaler | Dalsingsarai, Bihar</title>
+  <meta name="description" content="Wholesale supplier of polythene bags, PP woven sacks, BOPP adhesive tapes, and stretch rolls at Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114." />
+
+  <!-- Local Google Business SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WholesaleStore",
+    "name": "Sachin Plastic & Packaging Wholesaler",
+    "description": "Wholesale supplier of polythene bags, PP woven bags, BOPP adhesive tapes, and commercial packaging materials in Dalsingsarai.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Near Masjid, Bus Stand Rd, SardarGunj",
+      "addressLocality": "Dalsingsarai",
+      "addressRegion": "Bihar",
+      "postalCode": "848114",
+      "addressCountry": "IN"
+    },
+    "telephone": "+918873159540",
+    "openingHours": "Mo-Sa 09:00-20:00",
+    "priceRange": "₹₹"
+  }
+  </script>
+
   <style>
     :root {
       --primary: #0f4c81;
@@ -29,6 +51,7 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
+      padding-bottom: 80px;
     }
 
     a {
@@ -46,9 +69,9 @@
     }
 
     .nav-container {
-      max-width: 1100px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 1rem 1.25rem;
+      padding: 0.9rem 1.25rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -57,33 +80,40 @@
     }
 
     .brand h1 {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       color: var(--primary);
       font-weight: 700;
     }
 
     .brand span {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
       display: block;
     }
 
     .nav-actions {
       display: flex;
-      gap: 0.6rem;
+      gap: 0.5rem;
+      align-items: center;
+      flex-wrap: wrap;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.6rem 1.1rem;
+      gap: 0.4rem;
+      padding: 0.55rem 1rem;
       border-radius: 6px;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
       border: none;
-      transition: background 0.2s ease;
+      transition: background 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
     }
 
     .btn-primary {
@@ -104,51 +134,60 @@
       background: var(--accent-dark);
     }
 
+    .btn-lang {
+      background: #e2e8f0;
+      color: var(--text);
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-lang:hover {
+      background: #cbd5e1;
+    }
+
     /* Hero */
     .hero {
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
       color: #fff;
-      padding: 3.5rem 1.25rem;
+      padding: 3.2rem 1.25rem;
       text-align: center;
     }
 
     .hero-inner {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
     .badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.15);
-      padding: 0.3rem 0.85rem;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 0.3rem 0.9rem;
       border-radius: 999px;
       font-size: 0.82rem;
       margin-bottom: 1rem;
-      letter-spacing: 0.3px;
     }
 
     .hero h2 {
-      font-size: 2rem;
+      font-size: 1.95rem;
       line-height: 1.25;
-      margin-bottom: 1rem;
+      margin-bottom: 0.9rem;
     }
 
     .hero p {
       color: #e2e8f0;
-      font-size: 1.05rem;
-      margin-bottom: 1.75rem;
+      font-size: 1.02rem;
+      margin-bottom: 1.6rem;
     }
 
     .hero-buttons {
       display: flex;
       justify-content: center;
-      gap: 0.85rem;
+      gap: 0.8rem;
       flex-wrap: wrap;
     }
 
     .hero .btn {
-      padding: 0.8rem 1.5rem;
-      font-size: 1rem;
+      padding: 0.75rem 1.35rem;
+      font-size: 0.95rem;
     }
 
     .btn-outline-light {
@@ -163,26 +202,46 @@
 
     /* Sections */
     section {
-      max-width: 1100px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 3rem 1.25rem;
+      padding: 2.75rem 1.25rem;
     }
 
     .section-title {
-      font-size: 1.6rem;
+      font-size: 1.55rem;
       color: var(--primary-dark);
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.35rem;
     }
 
     .section-subtitle {
       color: var(--muted);
+      margin-bottom: 1.75rem;
+      font-size: 0.96rem;
+    }
+
+    /* Industries Badges */
+    .industry-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
       margin-bottom: 2rem;
+    }
+
+    .industry-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
     }
 
     /* Product Grid */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
       gap: 1.25rem;
     }
 
@@ -190,15 +249,31 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.4rem;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
 
+    .card-img {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      background: #e2e8f0;
+      display: block;
+    }
+
+    .card-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
     .card-tag {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
       color: var(--primary);
@@ -206,29 +281,28 @@
       padding: 0.2rem 0.55rem;
       border-radius: 4px;
       align-self: flex-start;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
     }
 
     .card h3 {
-      font-size: 1.15rem;
-      margin-bottom: 0.5rem;
+      font-size: 1.12rem;
+      margin-bottom: 0.45rem;
     }
 
     .card p {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--muted);
-      margin-bottom: 1.25rem;
+      margin-bottom: 1rem;
     }
 
     .card ul {
       list-style: none;
-      font-size: 0.88rem;
-      margin-bottom: 1.25rem;
-      color: var(--text);
+      font-size: 0.86rem;
+      margin-bottom: 1.1rem;
     }
 
     .card ul li {
-      padding: 0.2rem 0;
+      padding: 0.18rem 0;
     }
 
     .card ul li::before {
@@ -237,10 +311,89 @@
       font-weight: 700;
     }
 
+    /* Multi-Item Order Controls on Card */
+    .order-control {
+      border-top: 1px solid var(--border);
+      padding-top: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .qty-row {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    .qty-row input {
+      width: 100%;
+      padding: 0.5rem 0.65rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.88rem;
+    }
+
+    /* Size Chart Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--primary-dark);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Info & MOQ Strip */
+    .moq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .moq-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1.1rem;
+    }
+
+    .moq-box h4 {
+      color: var(--primary-dark);
+      margin-bottom: 0.3rem;
+      font-size: 1rem;
+    }
+
+    .moq-box p {
+      font-size: 0.88rem;
+      color: #334155;
+    }
+
     /* Two Column Quote & Location */
     .two-col {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 1.5rem;
     }
 
@@ -248,47 +401,103 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.6rem;
+      padding: 1.5rem;
     }
 
     .form-group {
-      margin-bottom: 1rem;
+      margin-bottom: 0.95rem;
     }
 
     .form-group label {
       display: block;
       font-size: 0.88rem;
       font-weight: 600;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.3rem;
     }
 
     .form-group input,
-    .form-group select,
     .form-group textarea {
       width: 100%;
       padding: 0.65rem 0.8rem;
       border: 1px solid var(--border);
       border-radius: 6px;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       font-family: inherit;
     }
 
+    .cart-summary-box {
+      background: #f0fdf4;
+      border: 1px dashed #16a34a;
+      padding: 0.85rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+      font-size: 0.88rem;
+    }
+
     .info-item {
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
     }
 
     .info-item strong {
       display: block;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--primary);
     }
 
     .map-frame {
       width: 100%;
-      height: 220px;
+      height: 200px;
       border: 0;
       border-radius: 8px;
-      margin-top: 0.75rem;
+      margin-top: 0.6rem;
+    }
+
+    .qr-section {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 1.1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .qr-section img {
+      width: 82px;
+      height: 82px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px;
+      background: #fff;
+    }
+
+    /* Sticky Bottom WhatsApp Order Bar */
+    .floating-cart {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--primary-dark);
+      color: #fff;
+      padding: 0.75rem 1.25rem;
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 200;
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .floating-cart.active {
+      display: flex;
+    }
+
+    .floating-cart-inner {
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
     }
 
     /* Footer */
@@ -303,6 +512,20 @@
     footer strong {
       color: #fff;
     }
+
+    /* Print / PDF Styles */
+    @media print {
+      header, .hero-buttons, .order-control, .floating-cart, #quote form, .map-frame {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        padding-bottom: 0;
+      }
+      .card {
+        break-inside: avoid;
+      }
+    }
   </style>
 </head>
 <body>
@@ -311,12 +534,13 @@
   <header>
     <div class="nav-container">
       <div class="brand">
-        <h1>Sachin Plastic & Packaging Wholesaler</h1>
-        <span>SardarGunj, Dalsingsarai, Bihar</span>
+        <h1 data-en="Sachin Plastic & Packaging Wholesaler" data-hi="सचिन प्लास्टिक एंड पैकेजिंग होलसेलर">Sachin Plastic & Packaging Wholesaler</h1>
+        <span data-en="SardarGunj, Dalsingsarai, Bihar" data-hi="सरदारगंज, दलसिंहसराय, बिहार">SardarGunj, Dalsingsarai, Bihar</span>
       </div>
       <div class="nav-actions">
-        <a href="tel:+918873*****" class="btn btn-primary">Call Shop</a>
-        <a href="https://wa.me/918873*****?text=Hello%20Sachin%20Plastic%20%26%20Packaging%20Wholesaler%2C%20I%20want%20to%20enquire%20about%20wholesale%20rates." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
+        <button type="button" class="btn btn-lang" onclick="toggleLanguage()" id="langBtn">हिंदी में देखें</button>
+        <a href="tel:+918873159540" class="btn btn-primary" data-en="Call Shop" data-hi="कॉल करें">Call Shop</a>
+        <a href="https://wa.me/918873159540?text=Hello%20Sachin%20Plastic%20%26%20Packaging%20Wholesaler%2C%20I%20want%20to%20enquire%20about%20wholesale%20rates." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp</a>
       </div>
     </div>
   </header>
@@ -324,162 +548,139 @@
   <!-- Hero Section -->
   <div class="hero">
     <div class="hero-inner">
-      <div class="badge">Wholesale & Bulk Supply • Dalsingsarai</div>
-      <h2>Reliable Plastic & Packaging Supplies at Wholesale Rates</h2>
-      <p>Direct bulk stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and commercial packaging materials for retailers, kirana stores, and businesses.</p>
+      <div class="badge" data-en="Wholesale & Bulk Supply • Dalsingsarai (848114)" data-hi="थोक और बल्क सप्लाई • दलसिंहसराय (848114)">Wholesale & Bulk Supply • Dalsingsarai (848114)</div>
+      <h2 data-en="Reliable Plastic & Packaging Supplies at Wholesale Rates" data-hi="थोक रेट पर भरोसेमंद प्लास्टिक और पैकेजिंग सामान">Reliable Plastic & Packaging Supplies at Wholesale Rates</h2>
+      <p data-en="Ready stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and packaging rolls for retailers, kirana stores, mills, and businesses." data-hi="किराना दुकानों, आटा-दाल मिलों, गारमेंट शॉप्स और व्यापारियों के लिए पॉलीथीन बैग, बोरी (PP Sacks), टेप और पैकेजिंग रोल का पूरा स्टॉक।">Ready stock of polythene bags, PP woven sacks, BOPP adhesive tapes, and packaging rolls for retailers, kirana stores, mills, and businesses.</p>
       <div class="hero-buttons">
-        <a href="#products" class="btn btn-whatsapp">View Product Catalogue</a>
-        <a href="#quote" class="btn btn-outline-light">Request Bulk Rate List</a>
+        <a href="#products" class="btn btn-whatsapp" data-en="Build Bulk Order List" data-hi="थोक ऑर्डर लिस्ट बनाएं">Build Bulk Order List</a>
+        <button type="button" onclick="window.print()" class="btn btn-outline-light" data-en="Download Stock List (PDF)" data-hi="स्टॉक लिस्ट डाउनलोड करें (PDF)">Download Stock List (PDF)</button>
       </div>
     </div>
   </div>
 
-  <!-- Products Section -->
+  <!-- Products & Multi-Item Cart Builder -->
   <section id="products">
-    <h2 class="section-title">Wholesale Product Range</h2>
-    <p class="section-subtitle">Available in bulk bundles, rolls, and custom sizes for daily retail and commercial use.</p>
+    <h2 class="section-title" data-en="Wholesale Product Catalogue" data-hi="थोक प्रोडक्ट कैटलॉग">Wholesale Product Catalogue</h2>
+    <p class="section-subtitle" data-en="Enter quantities for the items you need and send a combined order inquiry directly to WhatsApp." data-hi="नीचे दिए गए सामान की मात्रा (Quantity) भरें और एक साथ पूरी लिस्ट व्हाट्सएप पर भेजें।">Enter quantities for the items you need and send a combined order inquiry directly to WhatsApp.</p>
+
+    <!-- Industries Served -->
+    <div class="industry-strip">
+      <span class="industry-pill" data-en="🏪 Kirana & Grocery Stores" data-hi="🏪 किराना और जनरल स्टोर">🏪 Kirana & Grocery Stores</span>
+      <span class="industry-pill" data-en="🌾 Grain & Flour Mills" data-hi="🌾 गल्ला और आटा मिल">🌾 Grain & Flour Mills</span>
+      <span class="industry-pill" data-en="👕 Garment & Retail Shops" data-hi="👕 कपड़ा और रिटेल दुकान">👕 Garment & Retail Shops</span>
+      <span class="industry-pill" data-en="📦 Courier & Transport Packers" data-hi="📦 ट्रांसपोर्ट और पैकिंग">📦 Courier & Transport Packers</span>
+      <span class="industry-pill" data-en="🔩 Hardware & Industrial" data-hi="🔩 हार्डवेयर और इंडस्ट्रियल">🔩 Hardware & Industrial</span>
+    </div>
 
     <div class="grid">
+      <!-- Item 1: Polythene Bags -->
       <div class="card">
-        <div>
-          <span class="card-tag">Bulk Bundles</span>
-          <h3>Polythene Bags</h3>
-          <p>Durable carry bags and packaging pouches suited for grocery stores, garment shops, and general retail.</p>
-          <ul>
-            <li>LDPE & HM-HDPE Bags</li>
-            <li>Multiple Sizes & Thicknesses</li>
-            <li>Plain & Gusseted Options</li>
-          </ul>
+        <img
+          class="card-img"
+          src="https://images.unsplash.com/photo-1597484661973-ee6cd0b6482c?auto=format&fit=crop&w=600&q=80"
+          alt="Wholesale Polythene Bags"
+          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>Polythene Bags (Bulk)</text></svg>'"
+        />
+        <div class="card-body">
+          <div>
+            <span class="card-tag" data-en="Bulk Bundles" data-hi="थोक बंडल">Bulk Bundles</span>
+            <h3 data-en="Polythene Bags" data-hi="पॉलीथीन बैग (Polythene Bags)">Polythene Bags</h3>
+            <p data-en="High-clarity LDPE & durable HM-HDPE carry bags and grocery packaging pouches." data-hi="किराना, सब्जी, मिठाई और जनरल पैकिंग के लिए मजबूत पॉलीथीन बैग।">High-clarity LDPE & durable HM-HDPE carry bags and grocery packaging pouches.</p>
+            <ul>
+              <li data-en="All standard sizes (8x10 to 20x26)" data-hi="सभी साइज उपलब्ध (8x10 से 20x26)">All standard sizes (8x10 to 20x26)</li>
+              <li data-en="Plain & Gusseted pouches" data-hi="प्लेन और गसेट पाउच">Plain & Gusseted pouches</li>
+            </ul>
+          </div>
+          <div class="order-control">
+            <div class="qty-row">
+              <input type="text" id="qty-poly" placeholder="e.g., 25 kg (12x16)" oninput="updateCart()" />
+            </div>
+          </div>
         </div>
-        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Polythene%20Bags." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
       </div>
 
+      <!-- Item 2: Woven Bags -->
       <div class="card">
-        <div>
-          <span class="card-tag">Heavy Duty</span>
-          <h3>Woven Bags (PP Sacks)</h3>
-          <p>High-strength polypropylene woven sacks built for grains, flour, pulses, fertilizers, and bulk goods.</p>
-          <ul>
-            <li>Laminated & Unlaminated Sacks</li>
-            <li>10 kg to 50 kg Capacity</li>
-            <li>Tear & Moisture Resistant</li>
-          </ul>
+        <img
+          class="card-img"
+          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80"
+          alt="PP Woven Sacks and Bags"
+          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>PP Woven Bags / Sacks</text></svg>'"
+        />
+        <div class="card-body">
+          <div>
+            <span class="card-tag" data-en="Heavy Duty" data-hi="हैवी ड्यूटी">Heavy Duty</span>
+            <h3 data-en="Woven Bags (PP Sacks)" data-hi="प्लास्टिक बोरी (PP Woven Bags)">Woven Bags (PP Sacks)</h3>
+            <p data-en="Tear-resistant polypropylene woven sacks for grains, flour, pulses, and fertilizers." data-hi="अनाज, आटा, दाल, खाद और भारी सामान के लिए मजबूत पीपी बोरी।">Tear-resistant polypropylene woven sacks for grains, flour, pulses, and fertilizers.</p>
+            <ul>
+              <li data-en="10 kg, 25 kg & 50 kg capacity" data-hi="10 किलो, 25 किलो और 50 किलो क्षमता">10 kg, 25 kg & 50 kg capacity</li>
+              <li data-en="Laminated & Unlaminated options" data-hi="लेमिनेटेड और बिना लेमिनेटेड">Laminated & Unlaminated options</li>
+            </ul>
+          </div>
+          <div class="order-control">
+            <div class="qty-row">
+              <input type="text" id="qty-woven" placeholder="e.g., 200 pcs (50 kg)" oninput="updateCart()" />
+            </div>
+          </div>
         </div>
-        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Woven%20Bags." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
       </div>
 
+      <!-- Item 3: Adhesive Tapes -->
       <div class="card">
-        <div>
-          <span class="card-tag">Carton Sealing</span>
-          <h3>Adhesive Tapes</h3>
-          <p>Strong-grip BOPP packaging tapes for box sealing, dispatch, and warehouse operations.</p>
-          <ul>
-            <li>Transparent & Brown BOPP Tapes</li>
-            <li>1-inch, 2-inch & 3-inch Widths</li>
-            <li>High-Tack Industrial Adhesive</li>
-          </ul>
+        <img
+          class="card-img"
+          src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=600&q=80"
+          alt="BOPP Packaging Adhesive Tapes"
+          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>BOPP Adhesive Tapes</text></svg>'"
+        />
+        <div class="card-body">
+          <div>
+            <span class="card-tag" data-en="Carton Sealing" data-hi="कार्टन सीलिंग">Carton Sealing</span>
+            <h3 data-en="Adhesive Tapes (BOPP)" data-hi="पैकिंग टेप (Adhesive Tapes)">Adhesive Tapes (BOPP)</h3>
+            <p data-en="Strong-grip transparent and brown box sealing tapes for dispatch and shop use." data-hi="कार्टन और पार्सल पैकिंग के लिए मजबूत चिपकने वाला ट्रांसपेरेंट और ब्राउन टेप।">Strong-grip transparent and brown box sealing tapes for dispatch and shop use.</p>
+            <ul>
+              <li data-en="1-inch, 2-inch & 3-inch widths" data-hi="1 इंच, 2 इंच और 3 इंच चौड़ाई">1-inch, 2-inch & 3-inch widths</li>
+              <li data-en="Single roll & full box rates" data-hi="सिंगल रोल और पूरी पेटी उपलब्ध">Single roll & full box rates</li>
+            </ul>
+          </div>
+          <div class="order-control">
+            <div class="qty-row">
+              <input type="text" id="qty-tape" placeholder="e.g., 2 boxes (2-inch Brown)" oninput="updateCart()" />
+            </div>
+          </div>
         </div>
-        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Adhesive%20Tapes." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
       </div>
 
+      <!-- Item 4: Stretch Film & Rolls -->
       <div class="card">
-        <div>
-          <span class="card-tag">Protective Wrap</span>
-          <h3>Packaging Rolls & Sheets</h3>
-          <p>Industrial wrapping films and sheets to protect goods during storage and long-distance transport.</p>
-          <ul>
-            <li>Stretch Film & Shrink Rolls</li>
-            <li>Plastic Packaging Sheets</li>
-            <li>Bulk Roll Supply</li>
-          </ul>
+        <img
+          class="card-img"
+          src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80"
+          alt="Plastic Packaging Rolls and Stretch Film"
+          onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22300%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23e0f2fe%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22sans-serif%22 font-size=%2224%22 fill=%22%230f4c81%22 text-anchor=%22middle%22>Stretch Film &amp; Rolls</text></svg>'"
+        />
+        <div class="card-body">
+          <div>
+            <span class="card-tag" data-en="Protective Wrap" data-hi="प्रोटेक्टिव रैप">Protective Wrap</span>
+            <h3 data-en="Packaging Rolls & Sheets" data-hi="पैकेजिंग रोल और शीट">Packaging Rolls & Sheets</h3>
+            <p data-en="Stretch wrap films and plastic sheets to protect goods from dust and moisture." data-hi="सामान को धूल और नमी से बचाने के लिए स्ट्रेच फिल्म और प्लास्टिक शीट रोल।">Stretch wrap films and plastic sheets to protect goods from dust and moisture.</p>
+            <ul>
+              <li data-en="Manual & machine stretch rolls" data-hi="मैनुअल और मशीन स्ट्रेच रोल">Manual & machine stretch rolls</li>
+              <li data-en="Heavy gauge polythene sheets" data-hi="मोटे गेज की प्लास्टिक शीट">Heavy gauge polythene sheets</li>
+            </ul>
+          </div>
+          <div class="order-control">
+            <div class="qty-row">
+              <input type="text" id="qty-roll" placeholder="e.g., 4 rolls stretch film" oninput="updateCart()" />
+            </div>
+          </div>
         </div>
-        <a href="https://wa.me/918873*****?text=Hello%2C%20please%20share%20wholesale%20rates%20for%20Packaging%20Rolls." target="_blank" rel="noopener" class="btn btn-whatsapp">Enquire on WhatsApp</a>
       </div>
     </div>
-  </section>
 
-  <!-- Bulk Quote & Store Location -->
-  <section id="quote">
-    <div class="two-col">
-      <!-- Instant WhatsApp Quote Form -->
-      <div class="box">
-        <h2 class="section-title">Get a Quick Bulk Quote</h2>
-        <p class="section-subtitle">Fill in your requirement below to send your order inquiry directly to our shop on WhatsApp.</p>
-
-        <form onsubmit="sendWhatsAppQuote(event)">
-          <div class="form-group">
-            <label for="buyerName">Your Name / Shop Name</label>
-            <input type="text" id="buyerName" required placeholder="e.g., Sharma General Store" />
-          </div>
-          <div class="form-group">
-            <label for="productSelect">Product Category</label>
-            <select id="productSelect">
-              <option value="Polythene Bags">Polythene Bags</option>
-              <option value="Woven Bags (PP Sacks)">Woven Bags (PP Sacks)</option>
-              <option value="Adhesive Tapes">Adhesive Tapes</option>
-              <option value="Packaging Rolls & Sheets">Packaging Rolls & Sheets</option>
-              <option value="Mixed Wholesale Order">Mixed Wholesale Order</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="quantity">Estimated Quantity & Size Details</label>
-            <textarea id="quantity" rows="3" required placeholder="e.g., 50 kg polythene bags (12x16) and 2 boxes of 2-inch brown tape"></textarea>
-          </div>
-          <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Send Inquiry via WhatsApp</button>
-        </form>
+    <!-- MOQ & Delivery Info -->
+    <div class="moq-grid">
+      <div class="moq-box">
+        <h4 data-en="📦 Wholesale Minimum Order" data-hi="📦 न्यूनतम थोक ऑर्डर">📦 Wholesale Minimum Order</h4>
+        <p data-en="Bulk pricing starts from 1 full bundle / 1 carton box. Mixed retail-wholesale orders welcome at store." data-hi="थोक रेट 1 पूरे बंडल या 1 कार्टन बॉक्स से शुरू होते हैं। दुकान पर मिक्स ऑर्डर भी उपलब्ध हैं।">Bulk pricing starts from 1 full bundle / 1 carton box. Mixed retail-wholesale orders welcome at store.</p>
       </div>
-
-      <!-- Shop Address & Map -->
-      <div class="box">
-        <h2 class="section-title">Visit Our Wholesale Store</h2>
-        <p class="section-subtitle">Walk in for sample checks and same-day bulk pickup.</p>
-
-        <div class="info-item">
-          <strong>Shop Address</strong>
-          <span>Sachin Plastic, Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</span>
-        </div>
-
-        <div class="info-item">
-          <strong>Business Hours</strong>
-          <span>Monday – Saturday: 9:00 AM – 8:00 PM</span>
-        </div>
-
-        <div class="info-item">
-          <strong>Direct Contact</strong>
-          <span>+91 98765 43210</span>
-        </div>
-
-        <iframe
-          class="map-frame"
-          title="Sachin Plastic & Packaging Wholesaler Location"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          src="https://maps.google.com/maps?q=Sachin%20Plastic%20Bus%20Stand%20Rd%20SardarGunj%20Dalsingsarai%20Bihar%20848114&t=&z=15&ie=UTF8&iwloc=&output=embed">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p><strong>Sachin Plastic & Packaging Wholesaler</strong></p>
-    <p>Near Masjid, Bus Stand Rd, SardarGunj, Dalsingsarai, Bihar 848114</p>
-  </footer>
-
-  <script>
-    // Replace with your shop's 10-digit mobile number prefixed with 91
-    const SHOP_WHATSAPP_NUMBER = "918873*****";
-
-    function sendWhatsAppQuote(event) {
-      event.preventDefault();
-      const name = document.getElementById("buyerName").value.trim();
-      const product = document.getElementById("productSelect").value;
-      const details = document.getElementById("quantity").value.trim();
-
-      const message = `Hello Sachin Plastic & Packaging Wholesaler,\n\n*Name/Shop:* ${name}\n*Product:* ${product}\n*Requirement:* ${details}\n\nPlease share your best wholesale rates.`;
-      const url = `https://wa.me/${SHOP_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-      window.open(url, "_blank", "noopener");
-    }
-  </script>
-</body>
-</html>
